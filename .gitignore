@@ -52,3 +52,4 @@ out/
 # Fisiere de sistem
 .DS_Store
 Thumbs.db
+/src/main/java/com/lifesbalancer/dao/DbConfig.java
